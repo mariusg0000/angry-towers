@@ -1,0 +1,62 @@
+# Godot-specific ignores
+.godot/
+export_presets.cfg
+build/
+export/
+*.apk
+*.aab
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+
+# Mono-specific ignores
+.mono/
+*.sln
+*.csproj
+*.pdb
+
+# Python ignores
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and local data
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+credentials*
+*.db
+*.sqlite
+*.sqlite3
+
+# OS/editor ignores
+.DS_Store
+.idea/
+.vscode/
+*~
+*.swp
+
+# General ignores
+.tmp/
+*.log
+
+# Local-only archives/notes: kept on disk, excluded from repo
+/RawGraphics/
+/hermes/
+/task_history/
+/active_task.md
+/plan.md
+/task.md
+/test.py
+/test2.py
+/control.tscn
